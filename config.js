@@ -4,7 +4,7 @@ window.CONFIG = {
   discordId: "828459928368054324",
   username: "webported",
   useDiscordName: true,
-  avatar: "",
+  avatar: "https://cdn.discordapp.com/avatars/828459928368054324/ba273d0f4f583a24e7eddcac08e5016d.png?size=1024",
   useDiscordAvatar: true,
 
   bubble: "...",
