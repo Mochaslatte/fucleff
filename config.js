@@ -54,7 +54,7 @@ window.CONFIG = {
       ramp: " .,:;-=+*#%@",
       fontSize: 13,
       fps: 24,
-      deep: [92, 38, 140],
+      deep: [92, 38, 141],
       glow: [236, 132, 224],
       stars: true,
       mouseGlow: true
