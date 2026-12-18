@@ -7,7 +7,7 @@ window.CONFIG = {
   avatar: "https://cdn.discordapp.com/avatars/828459928368054324/ba273d0f4f583a24e7eddcac08e5016d.png?size=1024",
   useDiscordAvatar: true,
 
-  bubble: "...",
+  bubble: "fuck off and stop asking!",
   useDiscordCustomStatus: true,
 
   fallbackStatus: "online",
