@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PS3 Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <div class="ps3-profile" id="profile">
+    <div class="top-section">
+
+      <div class="avatar-container">
+        <div class="avatar-highlight"></div>
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Avatar" class="avatar" id="avatar">
+      </div>
+      <div class="user-info">
+        <div class="speech-bubble"><span id="bubble"></span></div>
+        <div class="username-row">
+          <span class="status-dot" id="dot"></span>
+          <span class="username" id="username"></span>
+        </div>
+        <div class="game-status-row" id="actRow">
+          <img alt="Controller" class="controller-icon" id="controllerIcon">
+          <img alt="Music" class="music-icon" id="musicIcon" style="display: none;">
+          <div class="game-name-container">
+            <span class="game-name" id="gameName"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lower-box">
+      <div class="middle-section">
+        <div class="pagination-bar">
+          <div class="dots" id="dots"></div>
+          <div class="r1-button" id="r1">R1<span class="triangle">&#9654;</span></div>
+        </div>
+        <div class="trophy-row-container">
+          <div class="pages-view">
+            <div class="pages-track" id="pagesTrack"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-section">
+        <div class="stats-header">
+          <div class="header-level-area" id="levelLabel"></div>
+          <div class="header-trophies-area" id="trophiesLabel"></div>
+        </div>
+        <div class="stats-content">
+          <div class="level-area">
+            <div class="level-info">
+              <img alt="Level Trophy" class="star-icon-img" id="levelIcon">
+              <span class="level-number" id="levelNum"></span>
+              <span class="percentage" id="pct"></span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="fill"></div>
+            </div>
+          </div>
+          <div class="trophies-area">
+            <span class="total-trophies" id="trophies"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
